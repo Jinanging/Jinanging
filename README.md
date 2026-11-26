@@ -29,7 +29,7 @@ Interested in **backend engineering** and **server development**
 
 ### 🏆 Award
 
-> 🥇 **D-Uniton Grand Prize** — [갈아탈까 (Galtalka)](https://github.com/2026-UniD-Hackathon-Team1/BE)
+🥇 **D-Uniton Grand Prize** — [갈아탈까 (Galtalka)](https://github.com/2026-UniD-Hackathon-Team1/BE)
 
 ---
 
